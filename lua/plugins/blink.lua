@@ -7,7 +7,6 @@ return {
                 show_on_insert = true,
             },
             ghost_text = {
-                enable = true,
                 show_with_menu = true,
             },
         },
