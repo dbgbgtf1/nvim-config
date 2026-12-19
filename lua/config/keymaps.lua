@@ -20,7 +20,7 @@ vim.keymap.set("n", "<A-]>", "<Cmd>BufferLineCycleNext<CR>")
 vim.keymap.set("n", "<A-x>", "<Cmd>BufferLinePickClose<CR>")
 vim.keymap.set("i", "<C-S-v>", '<C-r>+', { noremap = true, silent = true })
 
-vim.keymap.set("n", "<leader>fm", vim.lsp.buf.format, { desc = "code formate" })
+vim.keymap.set("n", "<leader>fm", vim.lsp.buf.format, { desc = "code format" })
 vim.keymap.set("n", "<leader>gd", vim.lsp.buf.definition, { desc = "goto definition" })
 vim.keymap.set("n", "<leader>gD", vim.lsp.buf.declaration, { desc = "goto declaration" })
 vim.keymap.set("n", "<leader>gr", vim.lsp.buf.references, { desc = "goto references" })
