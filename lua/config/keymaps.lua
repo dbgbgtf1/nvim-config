@@ -13,7 +13,6 @@ local function toggle_diagnostic_display()
 end
 
 vim.keymap.set("n", "<leader>e", toggle_diagnostic_display, {})
-vim.keymap.set('n', '<A-e>', '<Cmd>NvimTreeToggle<CR>')
 vim.keymap.set('', '<A-e>', '<Cmd>NvimTreeToggle<CR>')
 vim.keymap.set("n", "<A-[>", "<Cmd>BufferLineCyclePrev<CR>")
 vim.keymap.set("n", "<A-]>", "<Cmd>BufferLineCycleNext<CR>")
